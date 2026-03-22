@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>About</title>
+
+<style>
+
+body{
+    font-family:Arial;
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    margin:0;
+}
+
+/* Menu Bar */
+
+.navbar{
+background:#1e293b;
+padding:15px;
+}
+
+.navbar a{
+color:white;
+text-decoration:none;
+margin:0 15px;
+font-weight:bold;
+transition:0.3s;
+}
+
+.navbar a:hover{
+color:#38bdf8;
+}
+
+/* Page content */
+
+.container{
+padding:60px;
+}
+
+h2{
+    margin-bottom:30px;
+    animation:fadeIn 1s ease;
+}
+
+.card{
+    background:#1e293b;
+    padding:25px;
+    width:320px;
+    margin:auto;
+    border-radius:10px;
+    box-shadow:0 0 15px rgba(0,0,0,0.5);
+    animation:fadeUp 1s ease;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+
+
+p{
+    line-height:1.6;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes fadeIn{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Menu Bar -->
+
+<div class="navbar">
+<a href="portfolio.html">Home</a>
+<a href="about.html">About</a>
+<a href="skills.html">Skills</a>
+<a href="project.html">Projects</a>
+<a href="education.html">Education</a>
+<a href="contacts1.html">Contact</a>
+</div>
+
+<div class="container">
+
+<h2>About Me</h2>
+
+<div class="card">
+<p>
+I am <b>Adhul Jeejo</b>, an MCA student passionate about 
+<b>web development</b> and programming.
+</p>
+
+<p>
+I enjoy creating simple and responsive websites using 
+<b>HTML, CSS, and JavaScript</b>. I am always interested 
+in learning new technologies and improving my coding skills.
+</p>
+
+<p>
+My goal is to become a professional software developer 
+and build creative digital solutions.
+</p>
+</div>
+
+
+</div>
+
+</body>
+</html>
